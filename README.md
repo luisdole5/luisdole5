@@ -1,86 +1,67 @@
 <div align="center">
-  
-<h1>Hi, I'm Luis Donadiós León 👋</h1>
-
-<h3>Student of Computer Engineering | Technology and Software enthusiast</h3>
+  <h1>Hi, I'm Luis Donadiós León 👋</h1>
+  <h4>Computer Science & Engineering Student (Bilingual) at UC3M | Software Development & Cybersecurity enthusiast</h4>
 </div>
 
-<h4>About me</h4>
-<p>I'm a Computer Engineering student at UC3M. I'm that kind of person who genuinely loves coding and is always up for a new challenge or learning opportunity, since I'm a passionate learner.</p>
-<p>I love the idea of bringing ideas to life through code and I'm currently focused on personal proyects which help me learn and explore new fields.</p>
-<p>My future goal is to specialize in Cybersecurity.</p>
-<br>
-<h5>Hobbies:</h5>
-<p>Outside my studies, some of my hobbies are:</p>
-<ul>
-  <li>Videogames</li>
-  <li>Music</li>
-  <li>Board Games</li>
-</ul>
-<br>
-<h3>Skills</h3>
-<table align="center" style="width= auto">
-  <tr>
-    <th colspan="5">Programming Languages</th>
-  </tr>
-  <tr>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/3/31/Python-logo.png" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/C_Language_Logo.svg" width="100"></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Javascript_badge.svg" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Rlogo.png" width="100"></td>
-  </tr>
-  <tr>
-    <th colspan="5">Web & Data Bases</th>
-  </tr>
-  <tr>
-    <td></td>
-    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIxeNFO8PSlvOvudmrtLIOYdTpN6o77VKolQ&s" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" width="100"></td>
-    <td><img src="https://dri.es/files/images/blog/mysql-logo.jpg" width="100"></td>
-    <td></td>
-  </tr>
-  <tr>
-    <th colspan="5">Systems & DevOps</th>
-  </tr>
-  <tr>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Git-logo-orange.svg" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/GitHub_Invertocat_Logo.svg" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Windows_10x_Icon.png" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Linux-operatsion_tizimi.jpg" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Docker-svgrepo-com.svg" width="100"></td>
-  </tr>
-  <tr>
-    <th colspan="5">Other Tools & Technologies</th>
-  </tr>
-  <tr>
-    <td></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/PyCharm_Icon.svg/1200px-PyCharm_Icon.svg.png" width="100"></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/VirtualBox_2024_Logo.svg/1200px-VirtualBox_2024_Logo.svg.png" width="100"></td>
-    <td></td>
-  </tr>
-</table>
-<br>
-<h3>My Proyects</h3>
-<div align="center">
-  <button>Button for the proyects</button>
-</div>
-<br>
-<h3>Contact me</h3>
-<div align="center">
-  <a>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/LinkedIn-Logo.png" width="100">
+---
+
+### 👨‍💻 About Me
+I am a **Computer Science and Engineering** student (Bilingual Track) at **Universidad Carlos III de Madrid (UC3M)**, interested in software engineering, low-level performance, networking, and cybersecurity.
+
+- Currently finishing my degree and looking for **Software Engineering, Systems, or Cybersecurity internships**.
+- Long-term goal: pursuing a **Master's degree in Cybersecurity** after graduation.
+- Experience building performance-critical **C++23 / Intel oneTBB** applications, **Python** optimization solvers, and conducting **Linux/Network/Web security** labs.
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <strong>Languages & Databases</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,js,r,html,css,mysql,redis,mongodb,cassandra&perline=11" alt="Languages and Databases" />
+</p>
+
+<p align="center">
+  <strong>Systems, Tools & Dev Environments</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,cmake,vscode,pycharm&perline=8" alt="Tools and Environments" />
+</p>
+
+<p align="center">
+  <strong>Cybersecurity, Networking & Additional Tools</strong><br><br>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-0E4F8B?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/WSL-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="WSL" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white" alt="RStudio" />
+</p>
+
+---
+
+### 🚀 Featured Academic & Engineering Work
+
+> *Note: To respect UC3M academic integrity policies, university assignment source code is kept in private repositories. Summaries of key engineering work are listed below:*
+
+- **Cybersecurity Engineering Labs** *(Kali Linux, Nmap, Wireshark, John the Ripper, DVWA)*  
+  Linux access control (POSIX ACLs, capabilities, PAM modules), large-scale password auditing, PCAP traffic forensics, Metasploitable2 enumeration, web exploitation (SQLi, XSS, CSRF, Command Injection), and static malware analysis mapped to MITRE ATT&CK.
+- **Parallel 3D Ray-Tracing Engine** *(C++, Intel oneTBB, Docker, perf)*  
+  Shared-memory parallelization (`parallel_for`, `blocked_range2d`) with thread-local RNGs and HPC scalability benchmarks (1–256 threads) measuring runtime, energy, and power.
+- **High-Performance 3D Ray Tracer (AoS vs. SoA)** *(C++, CMake, GoogleTest, clang-tidy)*  
+  Sequential rendering engine comparing Array-of-Structures vs. Structure-of-Arrays cache/energy performance with automated unit and functional test suites.
+- **CSP Solver & A\* Heuristic Graph Search** *(Python, C++, Make, python-constraint)*  
+  Constraint satisfaction solver for NxN Binairo puzzles and an A\* (Haversine) vs. Dijkstra shortest-path engine orchestrated from Python on 320k+ node DIMACS road networks.
+- **Mario Bros Arcade Remake** *(Python, Pyxel)*  
+  Multi-stage Object-Oriented remake featuring jump/collision physics and enemy state machines.
+
+---
+
+### 📫 Contact Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/luis-donadios-leon" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Google_Mail.svg" width="100">
+  <a href="mailto:luisdole25@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-</div>
-<br>
-<h3>GitHub Stats</h3>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luisdole5&show_icons=true&theme=tokyonight" alt="luisdole5's GitHub Stats" />
-</div>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisdole5&layout=compact&theme=tokyonight" alt="luisdole5's Top Languages" />
-</div>
+</p>
